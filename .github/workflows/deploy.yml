@@ -1,5 +1,3 @@
-# Tests + build i publicació a GitHub Pages a cada push a main.
-# La web queda a https://<usuari>.github.io/<repo>/
 name: Publica a GitHub Pages
 
 on:
